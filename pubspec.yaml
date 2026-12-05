@@ -1,5 +1,5 @@
 name: govt_service_assistant
-description: "সরকারি সেবা সহায়ক (Govt Service Assistant) - নতুন Supabase, Firebase FCM ও Cloudinary সেটআপসহ পূর্ণাঙ্গ অ্যাপ"
+description: "সরকারি সেবা সহায়ক (Govt Service Assistant)"
 publish_to: 'none'
 version: 3.0.0+1
 
